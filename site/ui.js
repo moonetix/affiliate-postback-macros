@@ -32,11 +32,12 @@ function flash(button, ok) {
   label.textContent = ok ? 'Copied' : 'Press Ctrl+C';
   if (use && ok) use.setAttribute('href', '#i-check');
   button.classList.toggle('done', ok);
+  button.classList.toggle('fail', !ok);
   clearTimeout(timers.get(button));
   timers.set(button, setTimeout(() => {
     label.textContent = button.dataset.label;
     if (use) use.setAttribute('href', '#i-copy');
-    button.classList.remove('done');
+    button.classList.remove('done', 'fail');
   }, 2000));
   if (!live) return;
   live.textContent = ok ? `Copied ${what}.` : `Could not copy ${what}. It is selected, press Ctrl+C.`;
@@ -51,7 +52,7 @@ document.addEventListener('click', async (event) => {
   if (!button || button.disabled) return;
   const source = button.dataset.copy
     ? document.querySelector(button.dataset.copy)
-    : button.closest('.codeblock')?.querySelector('code');
+    : button.closest('.snip')?.querySelector('code');
   if (!source) return;
   const text = source instanceof HTMLTextAreaElement || source instanceof HTMLInputElement ? source.value : source.textContent;
   flash(button, await toClipboard(text, source));

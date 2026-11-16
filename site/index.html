@@ -16,307 +16,231 @@
 <script type="module" src="nav.js"></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#build">Skip to the builder</a>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="./" aria-label="Moonetix affiliate-postback-macros"><svg class="wm" viewBox="0 0 1116 204" role="img" aria-label="Moonetix"><path fill="currentColor" fill-rule="evenodd" d="M983.2 27.7C981.1 28.1,978 32.4,978 34.8C978 35.4,983.7 44.5,990.8 55.1C1017.8 95.9,1023.2 104.8,1022.5 107.5C1022.2 108.9,1019.9 113.1,1017.6 116.8C1015.2 120.4,1010.9 127.2,1008.1 131.7C997.1 149.4,992.4 156.7,987.9 164C977.7 180,977 183.7,983.7 186.5C987.8 188.2,1004.5 188.5,1010 187L1013.6 186 1018.5 177.7C1021.2 173.2,1023.9 168.6,1024.5 167.5C1027 163.1,1030 157.9,1033.9 151.5C1036.1 147.8,1038 144.3,1038 143.8C1038 142.2,1042.7 140.7,1045.4 141.4C1047.4 141.8,1050 145,1055.6 153.7C1079.4 190.5,1076.7 188,1092.7 188C1106.9 188,1111.8 186,1111.9 180.3C1111.9 179.1,1105.8 168.7,1098.2 157.2C1090.6 145.7,1076.1 123.6,1066 108C1019.4 36.8,1014 28.9,1011.4 27.9C1008.9 27,987.8 26.8,983.2 27.7M482.2 107.2L482.5 186.5 497 186.7C504.9 186.9,512.5 186.8,513.7 186.5L515.9 185.9 516.2 137.2C516.4 95.8,516.7 88.5,517.9 88.5C518.7 88.5,533.6 109.8,551.2 136C568.7 162.1,583.7 184.2,584.5 185.2L585.9 187 601.7 186.9C610.4 186.9,618 186.6,618.7 186.1C619.7 185.5,619.9 169,619.7 106.9L619.5 28.5 602.7 28.2L586 27.9 585.7 76.7L585.5 125.4 583.7 125.8C582.5 126,573.7 113.6,549.3 77L516.6 28 499.3 28L481.9 28 482.2 107.2M649.1 29.3C648.2 30.3,648 52,648.2 109.1L648.5 187.5 700.5 187.7L752.5 188 753.7 186.3C755.2 184.2,755.4 164.7,753.9 161.9L752.9 160 718.6 160C693.3 160,684 159.6,683.2 158.8C682.3 157.9,682 152.3,682 140.1L682 122.7 683.7 121.3C685.1 120.3,692.1 120,715.6 120C740.1 120,745.9 119.7,746.9 118.6C747.6 117.6,747.9 113.3,747.7 105.8L747.5 94.5 716.4 94C692 93.6,684.9 93.2,683.6 92.1L682 90.7 682 74.7L682 58.7 683.7 57.3C685.1 56.3,692.7 56,719.2 56L752.9 56 753.9 54C755.7 50.8,755.2 31.4,753.4 29.5L751.8 28 701 28C659.4 28,650 28.2,649.1 29.3M770.8 29.6C769.3 31.5,768.4 44.1,769.4 49.5C770.5 55.1,773.6 56,794.3 56L811.8 56 813.9 58.6L816 61.2 816 122.5L816 183.8 818.2 185.4C819.9 186.6,823.2 187,833.1 187L845.9 187 847.9 184.8L850 182.6 850 121.5L850 60.4 851.5 58.2L853.1 56 871.3 55.9L889.5 55.9 892.7 54L896 52 896 41.6C896 32.9,895.7 31,894.1 29.6L892.3 28 832.2 28L772.2 28 770.8 29.6M918.5 30.3L916.9 32.7 917.2 107.9L917.5 183.1 919.8 185L922.2 187 934.1 187L946.1 187 949 184L952 181.1 951.9 107.8L951.9 34.5 950 31.2L948 28 934 28L920 28 918.5 30.3M1.7 31.3L-0 32.7 -0 110.1C-0 169,0.2 187.8,1.2 188.8C2.8 190.4,31.1 190.4,32.8 188.8C33.6 187.9,34 176.6,34 144.4L34 101.2 35.4 100C36.2 99.3,37.5 99,38.2 99.2C38.9 99.4,47.1 114.9,56.5 133.5L73.5 167.5 86.3 167.7C95.6 167.9,99.6 167.7,100.7 166.7C101.6 166,109.7 150.5,118.7 132.1L135.2 98.8 137.3 99.1L139.5 99.5 139.7 143.4C139.9 173.8,140.3 187.7,141.1 188.6C141.9 189.6,146 190,158.1 190L174 190 174 111.3L174 32.7 172.2 31.3C169.8 29.5,136.2 29.4,133.8 31.3C132.9 32,128.9 39.3,124.9 47.5C114 70.2,108.4 81.9,99.8 100C89.9 120.6,89.5 121.5,87.3 121.5C85.3 121.5,85.7 122.1,72.1 94C47.2 42.3,42.7 33.3,41.2 31.7L39.6 30 21.5 30C8.1 30,3 30.4,1.7 31.3"/><path class="wm-g" fill-rule="evenodd" d="M367 3.2C349.1 8.3,334.9 18.5,325.5 33.3C323.6 36.3,317.7 47.5,312.6 58.1C284.3 116.4,285.8 112.7,288.5 118.3C291.6 124.9,298.9 125.6,303.3 119.7C305.7 116.5,326.9 75.1,334.4 58.9C341.8 42.9,353.3 29.5,362.6 26C378.1 20.2,398.3 26.1,413.1 40.8C425.5 53.2,430 64.4,430 83C430 89.4,429.6 96,429.1 97.6C428.6 99.1,427.6 102.5,426.9 105C421.9 121.7,406.7 140,391.5 147.4C382.2 152,378.6 152.9,366 153.8C351.8 154.9,357.2 156.4,375 156.4C391.9 156.4,397.8 155.2,411.8 148.8C433.7 138.8,451 118.5,456.8 96.5C462.1 75.9,460.7 62.2,451.6 43L447.6 34.5 437.5 24.5C425.5 12.6,416.6 7.4,401.2 3.3C395 1.7,372.4 1.6,367 3.2M1080.4 30.2C1079.3 31.4,1077.8 33.5,1077.1 34.8C1076.4 36.2,1075 38.6,1074 40.3C1073.1 42,1069 48.8,1065.1 55.3C1061.2 61.9,1058 67.5,1058 67.8C1058 68.2,1056.6 69.6,1054.9 71L1051.8 73.5 1061.9 88.9C1070.3 101.5,1072.3 104,1073.3 102.8C1074.5 101.5,1077.6 96.7,1090 77C1099.5 61.7,1104.7 53.4,1110.3 44.7C1116.6 34.9,1117 33.3,1113.6 30.1L1111.3 28 1096.8 28L1082.3 28 1080.4 30.2M258 49.1C227.9 55.3,204.2 74.6,194.3 101C189.9 112.5,189.5 115.3,189.5 129.5L189.5 143.5 191.8 150.5C199.9 174.8,221.9 195.8,245 200.9C248 201.6,251.2 202.6,252.2 203.1C254.6 204.3,272.4 204.2,277.3 202.9C286.8 200.4,289.8 199.3,296 196.3C304.5 192.2,313.9 184.4,319.6 176.6C323.6 171.3,330.2 158.3,345.5 126.5C347.3 122.6,351.4 114.1,354.6 107.5C361.6 92.9,362.3 87.3,357.6 83.4C354.6 80.8,351.6 80.4,347.5 81.9C345.4 82.7,342.4 87.9,331.2 110.7C323.6 126,316.3 141.1,314.9 144.4C311.8 152,303.1 165.1,297.2 171.1C287.2 181.5,274.3 184,258.5 178.7C242.8 173.5,228.1 160.1,222.5 146C215.2 127.4,216.4 108.4,226.1 88.9C234.5 72.2,248.1 59.9,265 53.9C270.3 52.1,273.5 51.6,282.7 51.6C288.9 51.6,294 51.4,294 51C294 48.6,267.5 47.2,258 49.1"/></svg><small>affiliate-postback-macros</small></a>
-    <nav class="secnav" aria-label="On this page">
-      <a href="#glance">At a glance</a>
+    <a class="brand" href="./" aria-label="Moonetix affiliate-postback-macros"><svg class="wm" viewBox="0 0 1116 204" role="img" aria-label="Moonetix"><path fill="currentColor" fill-rule="evenodd" d="M983.2 27.7C981.1 28.1,978 32.4,978 34.8C978 35.4,983.7 44.5,990.8 55.1C1017.8 95.9,1023.2 104.8,1022.5 107.5C1022.2 108.9,1019.9 113.1,1017.6 116.8C1015.2 120.4,1010.9 127.2,1008.1 131.7C997.1 149.4,992.4 156.7,987.9 164C977.7 180,977 183.7,983.7 186.5C987.8 188.2,1004.5 188.5,1010 187L1013.6 186 1018.5 177.7C1021.2 173.2,1023.9 168.6,1024.5 167.5C1027 163.1,1030 157.9,1033.9 151.5C1036.1 147.8,1038 144.3,1038 143.8C1038 142.2,1042.7 140.7,1045.4 141.4C1047.4 141.8,1050 145,1055.6 153.7C1079.4 190.5,1076.7 188,1092.7 188C1106.9 188,1111.8 186,1111.9 180.3C1111.9 179.1,1105.8 168.7,1098.2 157.2C1090.6 145.7,1076.1 123.6,1066 108C1019.4 36.8,1014 28.9,1011.4 27.9C1008.9 27,987.8 26.8,983.2 27.7M482.2 107.2L482.5 186.5 497 186.7C504.9 186.9,512.5 186.8,513.7 186.5L515.9 185.9 516.2 137.2C516.4 95.8,516.7 88.5,517.9 88.5C518.7 88.5,533.6 109.8,551.2 136C568.7 162.1,583.7 184.2,584.5 185.2L585.9 187 601.7 186.9C610.4 186.9,618 186.6,618.7 186.1C619.7 185.5,619.9 169,619.7 106.9L619.5 28.5 602.7 28.2L586 27.9 585.7 76.7L585.5 125.4 583.7 125.8C582.5 126,573.7 113.6,549.3 77L516.6 28 499.3 28L481.9 28 482.2 107.2M649.1 29.3C648.2 30.3,648 52,648.2 109.1L648.5 187.5 700.5 187.7L752.5 188 753.7 186.3C755.2 184.2,755.4 164.7,753.9 161.9L752.9 160 718.6 160C693.3 160,684 159.6,683.2 158.8C682.3 157.9,682 152.3,682 140.1L682 122.7 683.7 121.3C685.1 120.3,692.1 120,715.6 120C740.1 120,745.9 119.7,746.9 118.6C747.6 117.6,747.9 113.3,747.7 105.8L747.5 94.5 716.4 94C692 93.6,684.9 93.2,683.6 92.1L682 90.7 682 74.7L682 58.7 683.7 57.3C685.1 56.3,692.7 56,719.2 56L752.9 56 753.9 54C755.7 50.8,755.2 31.4,753.4 29.5L751.8 28 701 28C659.4 28,650 28.2,649.1 29.3M770.8 29.6C769.3 31.5,768.4 44.1,769.4 49.5C770.5 55.1,773.6 56,794.3 56L811.8 56 813.9 58.6L816 61.2 816 122.5L816 183.8 818.2 185.4C819.9 186.6,823.2 187,833.1 187L845.9 187 847.9 184.8L850 182.6 850 121.5L850 60.4 851.5 58.2L853.1 56 871.3 55.9L889.5 55.9 892.7 54L896 52 896 41.6C896 32.9,895.7 31,894.1 29.6L892.3 28 832.2 28L772.2 28 770.8 29.6M918.5 30.3L916.9 32.7 917.2 107.9L917.5 183.1 919.8 185L922.2 187 934.1 187L946.1 187 949 184L952 181.1 951.9 107.8L951.9 34.5 950 31.2L948 28 934 28L920 28 918.5 30.3M1.7 31.3L-0 32.7 -0 110.1C-0 169,0.2 187.8,1.2 188.8C2.8 190.4,31.1 190.4,32.8 188.8C33.6 187.9,34 176.6,34 144.4L34 101.2 35.4 100C36.2 99.3,37.5 99,38.2 99.2C38.9 99.4,47.1 114.9,56.5 133.5L73.5 167.5 86.3 167.7C95.6 167.9,99.6 167.7,100.7 166.7C101.6 166,109.7 150.5,118.7 132.1L135.2 98.8 137.3 99.1L139.5 99.5 139.7 143.4C139.9 173.8,140.3 187.7,141.1 188.6C141.9 189.6,146 190,158.1 190L174 190 174 111.3L174 32.7 172.2 31.3C169.8 29.5,136.2 29.4,133.8 31.3C132.9 32,128.9 39.3,124.9 47.5C114 70.2,108.4 81.9,99.8 100C89.9 120.6,89.5 121.5,87.3 121.5C85.3 121.5,85.7 122.1,72.1 94C47.2 42.3,42.7 33.3,41.2 31.7L39.6 30 21.5 30C8.1 30,3 30.4,1.7 31.3"/><path class="wm-g" fill-rule="evenodd" d="M367 3.2C349.1 8.3,334.9 18.5,325.5 33.3C323.6 36.3,317.7 47.5,312.6 58.1C284.3 116.4,285.8 112.7,288.5 118.3C291.6 124.9,298.9 125.6,303.3 119.7C305.7 116.5,326.9 75.1,334.4 58.9C341.8 42.9,353.3 29.5,362.6 26C378.1 20.2,398.3 26.1,413.1 40.8C425.5 53.2,430 64.4,430 83C430 89.4,429.6 96,429.1 97.6C428.6 99.1,427.6 102.5,426.9 105C421.9 121.7,406.7 140,391.5 147.4C382.2 152,378.6 152.9,366 153.8C351.8 154.9,357.2 156.4,375 156.4C391.9 156.4,397.8 155.2,411.8 148.8C433.7 138.8,451 118.5,456.8 96.5C462.1 75.9,460.7 62.2,451.6 43L447.6 34.5 437.5 24.5C425.5 12.6,416.6 7.4,401.2 3.3C395 1.7,372.4 1.6,367 3.2M1080.4 30.2C1079.3 31.4,1077.8 33.5,1077.1 34.8C1076.4 36.2,1075 38.6,1074 40.3C1073.1 42,1069 48.8,1065.1 55.3C1061.2 61.9,1058 67.5,1058 67.8C1058 68.2,1056.6 69.6,1054.9 71L1051.8 73.5 1061.9 88.9C1070.3 101.5,1072.3 104,1073.3 102.8C1074.5 101.5,1077.6 96.7,1090 77C1099.5 61.7,1104.7 53.4,1110.3 44.7C1116.6 34.9,1117 33.3,1113.6 30.1L1111.3 28 1096.8 28L1082.3 28 1080.4 30.2M258 49.1C227.9 55.3,204.2 74.6,194.3 101C189.9 112.5,189.5 115.3,189.5 129.5L189.5 143.5 191.8 150.5C199.9 174.8,221.9 195.8,245 200.9C248 201.6,251.2 202.6,252.2 203.1C254.6 204.3,272.4 204.2,277.3 202.9C286.8 200.4,289.8 199.3,296 196.3C304.5 192.2,313.9 184.4,319.6 176.6C323.6 171.3,330.2 158.3,345.5 126.5C347.3 122.6,351.4 114.1,354.6 107.5C361.6 92.9,362.3 87.3,357.6 83.4C354.6 80.8,351.6 80.4,347.5 81.9C345.4 82.7,342.4 87.9,331.2 110.7C323.6 126,316.3 141.1,314.9 144.4C311.8 152,303.1 165.1,297.2 171.1C287.2 181.5,274.3 184,258.5 178.7C242.8 173.5,228.1 160.1,222.5 146C215.2 127.4,216.4 108.4,226.1 88.9C234.5 72.2,248.1 59.9,265 53.9C270.3 52.1,273.5 51.6,282.7 51.6C288.9 51.6,294 51.4,294 51C294 48.6,267.5 47.2,258 49.1"/></svg>
+<span class="repo">affiliate-postback-macros</span></a>
+    <nav class="toc" aria-label="On this page">
       <a href="#build">Builder</a>
       <a href="#browse">Browse</a>
+      <a href="#glance">At a glance</a>
       <a href="#use">Use it</a>
     </nav>
-    <div class="actions">
-      <a class="btn pill" href="https://github.com/moonetix/affiliate-postback-macros">GitHub</a>
+    <div class="top-end">
+      <a href="https://github.com/moonetix/affiliate-postback-macros">GitHub</a>
+      <button class="theme-btn" type="button" id="theme-btn" aria-label="Colour theme: follows the system. Change" hidden><span class="tb-k">Theme: </span>auto</button>
     </div>
   </div>
 </header>
 
 <svg class="sprite" aria-hidden="true" focusable="false">
-  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
-  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.2c0 4.5-3.1 8.2-7.5 9.8-4.4-1.6-7.5-5.3-7.5-9.8V6L12 3z"/><path d="M9 12l2.2 2.2L15.2 10"/></symbol>
-  <symbol id="i-undo" viewBox="0 0 24 24"><path d="M4 9h11a5 5 0 0 1 0 10H8"/><path d="M8 5L4 9l4 4"/></symbol>
-  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l3 3M14 9l2 2"/></symbol>
-  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
-  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M5 20V11M11 20V5M17 20v-6M2.5 20h19"/></symbol>
-  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
-  <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="18.5" r="2.5"/><circle cx="18" cy="5.5" r="2.5"/><path d="M8.5 18.5H14a3.5 3.5 0 0 0 0-7h-4a3.5 3.5 0 0 1 0-7h5.5"/></symbol>
-  <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></symbol>
-  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8-4.2-4.1 5.9-.9L12 3.5z"/></symbol>
-  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
-  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
   <symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 5.5l6.5 6.5L9 18.5"/></symbol>
-  <symbol id="i-bad" viewBox="0 0 24 24"><path d="M12 4l9 16H3L12 4z"/><path d="M12 10v4.5M12 17.5h.01"/></symbol>
-  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7.5 11l4.5 4.5 4.5-4.5M5 20h14"/></symbol>
 </svg>
 
 <main class="wrap" id="main">
-  <section class="hero">
-    <div class="hero-copy">
-      <p class="eyebrow">Live demo, open source</p>
-      <h1>Postback macros, <span class="acc">side by side</span></h1>
-      <p>Macros, signature methods and reversal rules for tracking platforms and offerwall networks. Every fact links to the vendor page it comes from. Compare them at a glance, search the sheet or build a postback URL.</p>
-      <div class="cta">
-        <a class="btn primary lg" href="#build">Build a postback URL</a>
-        <a class="btn lg" href="#use">Use it in your project</a>
-      </div>
-      <ul class="facts" id="stats" aria-label="Dataset">
-        <li class="chip">Loading data</li>
-      </ul>
-    </div>
-    <div class="hero-art" aria-hidden="true">
-      <div class="bezel">
-        <div class="preview">
-          <div class="preview-bar"><i></i><i></i><i></i><span>postback URL</span></div>
-          <div class="preview-body" id="hero-preview"><p class="muted">Loading the sheet</p></div>
-        </div>
-      </div>
-    </div>
+  <section class="intro" aria-labelledby="intro-h">
+    <h1 id="intro-h">Postback macros of tracking platforms and offerwall networks</h1>
+    <p class="lede">The macros, signature methods and reversal rules that {{TRACKING}} tracking platforms and {{NETWORKS}} offerwall networks document for server-to-server postbacks. Every fact links to the vendor page it comes from, and the whole sheet is one JSON file with a schema.</p>
+    <dl class="facts">
+      <div><dt>Tracking platforms</dt><dd>{{TRACKING}}, of them {{TRACKERS}} trackers and {{NETWORK_PLATFORMS}} network platforms</dd></div>
+      <div><dt>Offerwall networks</dt><dd>{{NETWORKS}}, {{SIGNED}} document a signature</dd></div>
+      <div><dt>Macros and parameters</dt><dd>{{MACROS}} rows in {{CONCEPTS}} concepts</dd></div>
+      <div><dt>Vendor pages cited</dt><dd>{{PAGES}}, checked {{CHECKED}}</dd></div>
+      <div><dt>Page built</dt><dd>{{BUILT}}, Node {{NODE}}</dd></div>
+      <div><dt>Commit</dt><dd>{{COMMIT}}</dd></div>
+    </dl>
   </section>
 
-  <section class="sec" aria-labelledby="uses-h">
-    <div class="sec-head">
-      <h2 id="uses-h">What it <span class="acc">is for</span></h2>
-      <p>Three jobs it does for a rewards app, site, game or community.</p>
-    </div>
-    <ul class="use-grid">
-      <li class="card use">
-        <div class="use-head"><span class="tile"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-link"/></svg></span><h3>Wire an offerwall postback</h3></div>
-        <p>Look up the macros a network sends, such as the user ID, reward and transaction ID, and build the postback URL to paste into its dashboard.</p>
-      </li>
-      <li class="card use">
-        <div class="use-head"><span class="tile"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg></span><h3>Verify every reward</h3></div>
-        <p>See how each network signs its postbacks: the scheme, the signed input, the key and where the signature is sent, so only genuine requests credit a user.</p>
-      </li>
-      <li class="card use">
-        <div class="use-head"><span class="tile"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-undo"/></svg></span><h3>Handle reversals and retries</h3></div>
-        <p>Check how a reversal arrives and what your endpoint has to answer, so a chargeback takes a reward back once and a retry never credits it twice.</p>
-      </li>
-    </ul>
-  </section>
-
-  <div class="notice bad" id="load-error" role="alert" hidden>
-    <svg class="ic" aria-hidden="true" focusable="false"><use href="#i-bad"/></svg>
-    <div>
-      <strong>The data file did not load.</strong>
-      <span>Reload the page to try again. The same content is in the <a href="https://github.com/moonetix/affiliate-postback-macros#readme">README</a> and in <a href="https://github.com/moonetix/affiliate-postback-macros/blob/main/data/macros.json">data/macros.json</a> in the repo.</span>
-    </div>
+  <div class="load-error" id="load-error" role="alert" hidden>
+    <p><strong>The data file did not load.</strong> Reload the page to try again. The same content is in the <a href="https://github.com/moonetix/affiliate-postback-macros#readme">README</a> and in <a href="https://github.com/moonetix/affiliate-postback-macros/blob/main/data/macros.json">data/macros.json</a> in the repo.</p>
   </div>
 
-  <div id="sheet">
-  <section class="sec" id="glance" aria-labelledby="glance-h">
+  <section class="sec" data-sheet id="build" aria-labelledby="builder-h">
     <div class="sec-head">
-      <h2 id="glance-h">At <span class="acc">a glance</span></h2>
+      <h2 id="builder-h">Postback URL builder</h2>
+      <p>Pick an offerwall network to get the URL to paste into its dashboard, or a tracking platform to get its inbound postback filled with the sender's macros.</p>
+    </div>
+    <form id="builder" class="builder">
+      <div class="b-top">
+        <div class="field">
+          <label class="label" for="b-platform">Platform</label>
+          <select id="b-platform"></select>
+        </div>
+        <div class="field" id="b-sender-field" hidden>
+          <label class="label" for="b-sender">Conversion sent by</label>
+          <select id="b-sender" aria-describedby="b-sender-hint"></select>
+          <span id="b-sender-hint" class="hint">Values come from the sender's outbound macros.</span>
+        </div>
+        <div class="field grow">
+          <label class="label" for="b-base" id="b-base-label">Your postback endpoint</label>
+          <input id="b-base" type="url" autocomplete="off" spellcheck="false">
+        </div>
+      </div>
+      <div class="snip result">
+        <div class="snip-top"><span id="b-url-label">Example postback URL</span><button type="button" class="btn copy" data-copy="#b-url" aria-label="Copy the postback URL">Copy URL</button></div>
+        <pre class="code url" id="b-url" aria-labelledby="b-url-label" tabindex="0"></pre>
+      </div>
+      <div class="p-group" role="group" aria-labelledby="b-params-h">
+        <div class="p-head">
+          <h3 id="b-params-h">Parameters</h3>
+          <p id="b-optional-row"><label class="check"><input type="checkbox" id="b-optional"> <span id="b-optional-label">Show optional parameters</span></label></p>
+        </div>
+        <div class="scroll">
+          <table class="params" id="b-params">
+            <thead><tr><th scope="col">Use</th><th scope="col">Parameter</th><th scope="col">Value</th><th scope="col">Meaning</th><th scope="col">Source</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p id="b-fixed" class="note"></p>
+      </div>
+      <div id="b-notes" class="b-notes"></div>
+    </form>
+  </section>
+
+  <section class="sec" data-sheet id="browse" aria-labelledby="browse-h">
+    <div class="sec-head">
+      <h2 id="browse-h">Browse the sheet</h2>
+      <p>Every platform and network with its macros, signature, reversal and response rules. Each row links to the vendor page it comes from.</p>
+    </div>
+    <form class="filters" id="filters" role="search">
+      <div class="field grow">
+        <label class="label" for="q">Search the sheet</label>
+        <input id="q" type="search" placeholder="clickid, HMAC, chargeback, Everflow" autocomplete="off" spellcheck="false">
+      </div>
+      <fieldset class="seg" id="type">
+        <legend class="label">Type</legend>
+        <div class="seg-row">
+          <label><input type="radio" name="type" value="" checked><span>All <small id="n-all"></small></span></label>
+          <label><input type="radio" name="type" value="network"><span>Offerwall networks <small id="n-network"></small></span></label>
+          <label><input type="radio" name="type" value="tracking"><span>Tracking platforms <small id="n-tracking"></small></span></label>
+        </div>
+      </fieldset>
+    </form>
+    <div class="bar">
+      <p id="count" aria-live="polite">Loading the sheet.</p>
+      <div class="views">
+        <button type="button" class="btn" id="expand">Expand all</button>
+        <button type="button" class="btn" id="collapse">Collapse all</button>
+      </div>
+    </div>
+    <div class="empty-note" id="empty" hidden>
+      <p><strong>No platform or network matches.</strong> Try a macro name such as clickid, or a word such as reversal.</p>
+      <button type="button" class="btn" id="reset">Clear the search</button>
+    </div>
+    <div id="list" class="list"></div>
+  </section>
+
+  <section class="sec" data-sheet id="glance" aria-labelledby="glance-h">
+    <div class="sec-head">
+      <h2 id="glance-h">At a glance</h2>
       <p>Computed from <code>data/macros.json</code> when the page loads. Not documented means the cited vendor pages do not cover it; the feature may still exist.</p>
     </div>
-    <ul class="figs" id="g-figs" aria-label="Summary"></ul>
+    <dl class="stats" id="g-figs"></dl>
     <div class="pair">
-      <div class="card">
-        <div class="card-head">
-          <span class="tile"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-key"/></svg></span>
-          <h3>How offerwall networks sign postbacks</h3>
-          <p class="muted small">The scheme, where the signature is sent and whether the docs say how a reversal arrives.</p>
-        </div>
+      <div>
+        <h3 class="sub-h">How offerwall networks sign postbacks</h3>
+        <p class="tbl-note">The scheme, where the signature is sent and whether the docs say how a reversal arrives.</p>
         <table class="glance" id="g-sign">
           <thead><tr><th scope="col">Network</th><th scope="col">Signature</th><th scope="col">Reversals</th></tr></thead>
           <tbody></tbody>
         </table>
-        <button type="button" class="more" id="g-sign-more" aria-controls="g-sign" aria-expanded="false" hidden></button>
+        <button type="button" class="btn more" id="g-sign-more" aria-controls="g-sign" aria-expanded="false" hidden></button>
       </div>
-      <div class="card">
-        <div class="card-head">
-          <span class="tile"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chart"/></svg></span>
-          <h3 id="g-ow-h">Fields offerwall networks document</h3>
-          <p class="muted small">Bars count the networks that document each field.</p>
-        </div>
+      <div>
+        <h3 class="sub-h" id="g-ow-h">Fields offerwall networks document</h3>
+        <p class="tbl-note">Bars count the networks that document each field.</p>
         <ul class="cover" id="g-cover-ow" aria-labelledby="g-ow-h"></ul>
       </div>
     </div>
     <div class="pair">
-      <div class="card">
-        <div class="card-head">
-          <span class="tile"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-lock"/></svg></span>
-          <h3>How tracking platforms secure inbound postbacks</h3>
-          <p class="muted small">The parameter that carries the platform's click ID back, and what protects the endpoint.</p>
-        </div>
+      <div>
+        <h3 class="sub-h">How tracking platforms secure inbound postbacks</h3>
+        <p class="tbl-note">The parameter that carries the platform's click ID back, and what protects the endpoint.</p>
         <table class="glance" id="g-track">
           <thead><tr><th scope="col">Platform</th><th scope="col">Click ID parameter</th><th scope="col">Security</th></tr></thead>
           <tbody></tbody>
         </table>
-        <button type="button" class="more" id="g-track-more" aria-controls="g-track" aria-expanded="false" hidden></button>
+        <button type="button" class="btn more" id="g-track-more" aria-controls="g-track" aria-expanded="false" hidden></button>
       </div>
-      <div class="card">
-        <div class="card-head">
-          <span class="tile"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chart"/></svg></span>
-          <h3 id="g-tp-h">Fields tracking platforms document</h3>
-          <p class="muted small">Inbound parameters and outbound macros.</p>
-        </div>
+      <div>
+        <h3 class="sub-h" id="g-tp-h">Fields tracking platforms document</h3>
+        <p class="tbl-note">Inbound parameters and outbound macros.</p>
         <ul class="cover" id="g-cover-tp" aria-labelledby="g-tp-h"></ul>
       </div>
     </div>
   </section>
 
-  <section class="sec" id="build" aria-labelledby="builder-h">
+  <section class="sec" id="uses" aria-labelledby="uses-h">
     <div class="sec-head">
-      <h2 id="builder-h">Postback <span class="acc">URL builder</span></h2>
-      <p>Pick an offerwall network to get the URL to paste into its dashboard, or a tracking platform to get its inbound postback filled with the sender's macros.</p>
+      <h2 id="uses-h">What the sheet is used for</h2>
+      <p>Three jobs it does for a rewards app, site, game or community.</p>
     </div>
-    <div class="card tool">
-      <form id="builder" class="builder">
-        <div class="b-top">
-          <div class="field">
-            <label for="b-platform">Platform</label>
-            <select id="b-platform"></select>
-          </div>
-          <div class="field" id="b-sender-field" hidden>
-            <label for="b-sender">Conversion sent by</label>
-            <select id="b-sender" aria-describedby="b-sender-hint"></select>
-            <span id="b-sender-hint" class="muted hint">Values come from the sender's outbound macros.</span>
-          </div>
-          <div class="field grow">
-            <label for="b-base" id="b-base-label">Your postback endpoint</label>
-            <input id="b-base" type="url" autocomplete="off" spellcheck="false">
-          </div>
-        </div>
-        <div class="codeblock result">
-          <div class="cb-bar"><span id="b-url-label">Example postback URL</span><button type="button" class="copy main" data-copy="#b-url" aria-label="Copy the postback URL"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg><span class="copy-label">Copy URL</span></button></div>
-          <pre class="url" id="b-url" aria-labelledby="b-url-label" tabindex="0"></pre>
-        </div>
-        <div class="p-group" role="group" aria-labelledby="b-params-h">
-          <div class="p-head">
-            <h3 id="b-params-h">Parameters</h3>
-            <p id="b-optional-row"><label class="check"><input type="checkbox" id="b-optional"> <span id="b-optional-label">Show optional parameters</span></label></p>
-          </div>
-          <div class="table-wrap">
-            <table class="params" id="b-params">
-              <thead><tr><th scope="col">Use</th><th scope="col">Parameter</th><th scope="col">Value</th><th scope="col">Meaning</th><th scope="col">Source</th></tr></thead>
-              <tbody></tbody>
-            </table>
-          </div>
-          <p id="b-fixed" class="muted small"></p>
-        </div>
-        <div id="b-notes" class="notes"></div>
-      </form>
-    </div>
+    <dl class="uses">
+      <div><dt>Wire an offerwall postback</dt><dd>Look up the macros a network sends, such as the user ID, reward and transaction ID, and build the postback URL to paste into its dashboard.</dd></div>
+      <div><dt>Verify every reward</dt><dd>See how each network signs its postbacks: the scheme, the signed input, the key and where the signature is sent, so only genuine requests credit a user.</dd></div>
+      <div><dt>Handle reversals and retries</dt><dd>Check how a reversal arrives and what your endpoint has to answer, so a chargeback takes a reward back once and a retry never credits it twice.</dd></div>
+    </dl>
   </section>
-
-  <section class="sec" id="browse" aria-labelledby="browse-h">
-    <div class="sec-head">
-      <h2 id="browse-h">Browse <span class="acc">the sheet</span></h2>
-      <p>Every platform and network with its macros, signature, reversal and response rules. Each row links to the vendor page it comes from.</p>
-    </div>
-    <form class="filters" id="filters" role="search">
-      <div class="field">
-        <label for="q">Search the sheet</label>
-        <div class="search">
-          <svg class="ic" aria-hidden="true" focusable="false"><use href="#i-search"/></svg>
-          <input id="q" type="search" placeholder="clickid, HMAC, chargeback, Everflow" autocomplete="off" spellcheck="false">
-        </div>
-      </div>
-      <fieldset class="seg" id="type">
-        <legend>Type</legend>
-        <label><input type="radio" name="type" value="" checked><span>All <b id="n-all"></b></span></label>
-        <label><input type="radio" name="type" value="network"><span>Offerwall networks <b id="n-network"></b></span></label>
-        <label><input type="radio" name="type" value="tracking"><span>Tracking platforms <b id="n-tracking"></b></span></label>
-      </fieldset>
-    </form>
-    <div class="bar">
-      <p id="count" class="muted" aria-live="polite">Loading the sheet.</p>
-      <div class="views">
-        <button type="button" class="btn sm" id="expand">Expand all</button>
-        <button type="button" class="btn sm" id="collapse">Collapse all</button>
-      </div>
-    </div>
-    <div class="notice" id="empty" hidden>
-      <svg class="ic" aria-hidden="true" focusable="false"><use href="#i-search"/></svg>
-      <div>
-        <strong>No platform or network matches.</strong>
-        <span>Try a macro name such as clickid, or a word such as reversal.</span>
-      </div>
-      <button type="button" class="btn sm" id="reset">Clear the search</button>
-    </div>
-    <div id="list" class="list"></div>
-  </section>
-  </div>
 
   <section class="sec" id="use" aria-labelledby="use-h">
     <div class="sec-head">
-      <h2 id="use-h">Use it <span class="acc">in your project</span></h2>
+      <h2 id="use-h">Use it in your project</h2>
       <p>Everything on this page is one JSON file with a schema. Read it with any language; nothing to install.</p>
     </div>
-    <div class="card usage">
-      <div class="tabs" role="tablist" aria-label="Tool">
-        <button type="button" class="tab" role="tab" id="tab-jq" aria-controls="panel-jq" aria-selected="true">curl and jq</button>
-        <button type="button" class="tab" role="tab" id="tab-node" aria-controls="panel-node" aria-selected="false" tabindex="-1">Node.js</button>
+    <div class="tabs" role="tablist" aria-label="Tool">
+      <button type="button" class="tab" role="tab" id="tab-jq" aria-controls="panel-jq" aria-selected="true">curl and jq</button>
+      <button type="button" class="tab" role="tab" id="tab-node" aria-controls="panel-node" aria-selected="false" tabindex="-1">Node.js</button>
+    </div>
+    <div class="panel" role="tabpanel" id="panel-jq" aria-labelledby="tab-jq">
+      <div class="snip">
+        <div class="snip-top"><span>Get the file</span><button type="button" class="btn copy" data-copy aria-label="Copy the curl command">Copy</button></div>
+        <pre class="code" tabindex="0"><code data-snippet="get">curl -sO https://raw.githubusercontent.com/moonetix/affiliate-postback-macros/main/data/macros.json</code></pre>
       </div>
-      <div class="panel" role="tabpanel" id="panel-jq" aria-labelledby="tab-jq">
-        <div class="codeblock">
-          <div class="cb-bar"><span>Get the file</span><button type="button" class="copy" data-copy aria-label="Copy the curl command"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg><span class="copy-label">Copy</span></button></div>
-          <pre tabindex="0"><code data-snippet="get">curl -sO https://raw.githubusercontent.com/moonetix/affiliate-postback-macros/main/data/macros.json</code></pre>
-        </div>
-        <div class="codeblock">
-          <div class="cb-bar"><span>Signature scheme of every offerwall network</span><button type="button" class="copy" data-copy aria-label="Copy the jq example"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg><span class="copy-label">Copy</span></button></div>
-          <pre tabindex="0"><code data-snippet="jq">jq -r '.offerwall_networks[] | [.name, (.signature.scheme // "none documented")] | @tsv' macros.json</code></pre>
-        </div>
-        <div class="codeblock out">
-          <div class="cb-bar"><span id="jq-out-label">Output</span></div>
-          <pre tabindex="0"><code data-snippet="jq-out" id="jq-out">Run the command to see one line per network.</code></pre>
-        </div>
+      <div class="snip">
+        <div class="snip-top"><span>Signature scheme of every offerwall network</span><button type="button" class="btn copy" data-copy aria-label="Copy the jq example">Copy</button></div>
+        <pre class="code" tabindex="0"><code data-snippet="jq">jq -r '.offerwall_networks[] | [.name, (.signature.scheme // "none documented")] | @tsv' macros.json</code></pre>
       </div>
-      <div class="panel" role="tabpanel" id="panel-node" aria-labelledby="tab-node" hidden>
-        <div class="codeblock">
-          <div class="cb-bar"><span>Get the file</span><button type="button" class="copy" data-copy aria-label="Copy the curl command for Node.js"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg><span class="copy-label">Copy</span></button></div>
-          <pre tabindex="0"><code data-snippet="node-get">curl -sO https://raw.githubusercontent.com/moonetix/affiliate-postback-macros/main/data/macros.json</code></pre>
-        </div>
-        <div class="codeblock">
-          <div class="cb-bar"><span>payout.mjs: the payout macro in a tracker's outbound postback</span><button type="button" class="copy" data-copy aria-label="Copy the Node.js example"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg><span class="copy-label">Copy</span></button></div>
-          <pre tabindex="0"><code data-snippet="node">import { readFileSync } from 'node:fs';
+      <div class="snip out">
+        <div class="snip-top"><span id="jq-out-label">Output</span></div>
+        <pre class="code" tabindex="0"><code data-snippet="jq-out" id="jq-out">Run the command to see one line per network.</code></pre>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="panel-node" aria-labelledby="tab-node" hidden>
+      <div class="snip">
+        <div class="snip-top"><span>Get the file</span><button type="button" class="btn copy" data-copy aria-label="Copy the curl command for Node.js">Copy</button></div>
+        <pre class="code" tabindex="0"><code data-snippet="node-get">curl -sO https://raw.githubusercontent.com/moonetix/affiliate-postback-macros/main/data/macros.json</code></pre>
+      </div>
+      <div class="snip">
+        <div class="snip-top"><span>payout.mjs: the payout macro in a tracker's outbound postback</span><button type="button" class="btn copy" data-copy aria-label="Copy the Node.js example">Copy</button></div>
+        <pre class="code" tabindex="0"><code data-snippet="node">import { readFileSync } from 'node:fs';
 
 const data = JSON.parse(readFileSync('macros.json', 'utf8'));
 const voluum = data.tracking_platforms.find((p) =&gt; p.id === 'voluum');
 const payout = voluum.macros.find((m) =&gt; m.direction === 'outbound' &amp;&amp; m.concept === 'amount');
 console.log(payout.macro, payout.source);</code></pre>
-        </div>
-        <div class="codeblock out">
-          <div class="cb-bar"><span>Output of node payout.mjs</span></div>
-          <pre tabindex="0"><code data-snippet="node-out" id="node-out">Run the script to see the macro and its source.</code></pre>
-        </div>
       </div>
-      <ul class="files">
-        <li><a href="data/macros.json" download>macros.json</a><span class="sub">Everything on this page: concepts, mapping, platforms and networks.</span></li>
-        <li><a href="data/macros.schema.json" download>macros.schema.json</a><span class="sub">JSON Schema the data is validated against on every build.</span></li>
-      </ul>
-      <p class="muted small" id="edition"></p>
+      <div class="snip out">
+        <div class="snip-top"><span>Output of node payout.mjs</span></div>
+        <pre class="code" tabindex="0"><code data-snippet="node-out" id="node-out">Run the script to see the macro and its source.</code></pre>
+      </div>
     </div>
+    <ul class="files">
+      <li><a href="data/macros.json" download>macros.json</a><span class="sub">Everything on this page: concepts, mapping, platforms and networks.</span></li>
+      <li><a href="data/macros.schema.json" download>macros.schema.json</a><span class="sub">JSON Schema the data is validated against on every build.</span></li>
+    </ul>
+    <p class="note" id="edition"></p>
   </section>
 
-  <section class="guide card" aria-labelledby="guide-h">
-    <div class="guide-text">
-      <p class="kicker"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-book"/></svg>Moonetix Academy</p>
-      <h2 id="guide-h">What Are Postback Macros? Placeholders and URL Parameters</h2>
-      <p class="muted">The guide to the basics: what a postback macro is, how placeholders such as <code>{user_id}</code> and <code>{status}</code> get filled in, status values and the hash check.</p>
-    </div>
-    <a class="btn" href="https://moonetix.com/academy/glossary/what-are-postback-macros?from=github-pages-affiliate-postback-macros">Read the guide</a>
-  </section>
-
-  <section class="band" aria-labelledby="band-h">
-    <div>
-      <h2 id="band-h">Turn your traffic <span class="acc">into earnings.</span></h2>
-      <p>Moonetix is an affiliate network for publishers: add its offerwall to your rewards app, site, game or community, and your users earn your own currency by completing offers.</p>
-    </div>
-    <div class="cta">
-      <a class="btn lg" href="https://github.com/moonetix/affiliate-postback-macros"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-star"/></svg>Star on GitHub</a>
-      <a class="btn primary lg" href="https://moonetix.com/register?from=github-pages-affiliate-postback-macros">Sign up free</a>
-    </div>
-  </section>
-  <p class="sr-only" id="copy-live" role="status" aria-live="polite"></p>
+  <p class="maintainer">Maintained by <a href="https://moonetix.com">Moonetix</a>, an affiliate network.</p>
+  <p class="sr" id="copy-live" role="status" aria-live="polite"></p>
 </main>
 
 <footer class="foot">
   <div class="wrap">
     <span>MIT license. Vendor names belong to their owners.</span>
-    <span><a href="https://github.com/moonetix/affiliate-postback-macros">GitHub repo</a> - <a href="https://moonetix.com">moonetix.com</a></span>
+    <span>Source on <a href="https://github.com/moonetix/affiliate-postback-macros">GitHub</a></span>
   </div>
 </footer>
 </body>

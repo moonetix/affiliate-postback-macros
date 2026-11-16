@@ -1,6 +1,6 @@
 import {
   DIRECTION_LABEL, monthLabel, hostOf, networkParams, trackingParams, senderMacro, firstMacro, pickMacro, coverage,
-  isPlaceholder, exampleUrl, schemeSamples, sourcePages, shortList,
+  sourcePages, shortList,
 } from './builder.js';
 
 const $ = (sel) => document.querySelector(sel);
@@ -28,11 +28,10 @@ const icon = (id, cls = 'ic') => {
 };
 const src = (url, label = 'Source') => el('a', { href: url, class: 'src', text: label });
 const code = (text) => el('code', { text });
-const copyButton = (what) => el('button', { type: 'button', class: 'copy', 'data-copy': true, 'aria-label': `Copy the ${what}` },
-  icon('i-copy'), el('span', { class: 'copy-label', text: 'Copy' }));
-const exampleBlock = (label, text, what) => el('div', { class: 'codeblock example' },
-  el('div', { class: 'cb-bar' }, el('span', { text: label }), copyButton(what)),
-  el('pre', { class: 'soft', tabindex: '0' }, code(text)));
+const copyButton = (what) => el('button', { type: 'button', class: 'btn copy', 'data-copy': true, 'aria-label': `Copy the ${what}`, text: 'Copy' });
+const exampleBlock = (label, text, what) => el('div', { class: 'snip example' },
+  el('div', { class: 'snip-top' }, el('span', { text: label }), copyButton(what)),
+  el('pre', { class: 'code wrap', tabindex: '0' }, code(text)));
 
 let data;
 let concepts;
@@ -45,8 +44,8 @@ const LIST_CAP = 8;
 const SLACK = 2;
 const AUTO_OPEN = 3;
 const TYPES = {
-  network: { one: 'offerwall network', many: 'offerwall networks', title: 'Offerwall networks', icon: 'i-grid' },
-  tracking: { one: 'tracking platform', many: 'tracking platforms', title: 'Tracking platforms', icon: 'i-route' },
+  network: { one: 'offerwall network', many: 'offerwall networks', title: 'Offerwall networks' },
+  tracking: { one: 'tracking platform', many: 'tracking platforms', title: 'Tracking platforms' },
 };
 
 const conceptLabel = (id) => concepts.get(id)?.label ?? id;
@@ -92,42 +91,11 @@ function urlNodes(base, pairs) {
 
 function renderStats() {
   const all = [...data.offerwall_networks, ...data.tracking_platforms];
-  const latest = all.map((x) => x.checked).sort().at(-1);
   const pages = sourcePages(data).size;
-  const items = [
-    countOf(data.offerwall_networks.length, 'network'),
-    countOf(data.tracking_platforms.length, 'tracking'),
-    `Sources checked ${monthLabel(latest)}`,
-  ];
-  $('#stats').replaceChildren(...items.map((text) => el('li', { class: 'chip', text })));
   $('#edition').textContent = `Edition ${monthLabel(data.edition)}. ${pages} distinct vendor pages are cited. A monthly workflow fetches each cited page and opens an issue when one changes.`;
   $('#n-all').textContent = all.length;
   $('#n-network').textContent = data.offerwall_networks.length;
   $('#n-tracking').textContent = data.tracking_platforms.length;
-}
-
-function renderHero() {
-  const networks = data.offerwall_networks;
-  const main = networks.find((n) => n.id === 'moonetix') ?? networks[0];
-  const { base, pairs } = exampleUrl(main, DEFAULT_ENDPOINT);
-  const macros = pairs.filter((p) => isPlaceholder(p.value)).length;
-  const signed = networks.filter((n) => n.signature).length;
-  const box = $('#hero-preview');
-  box.replaceChildren(
-    el('p', { class: 'pv-kick' },
-      el('span', { text: `${main.name} postback` }),
-      el('span', { text: `${main.method}, ${macros} ${macros === 1 ? 'macro' : 'macros'}` })),
-    el('p', { class: 'url pv-url' }, ...urlNodes(base, pairs)),
-    el('p', { class: 'pv-kick' },
-      el('span', { text: 'How networks sign it' }),
-      el('span', { text: `${signed} of ${networks.length} document a scheme` })),
-  );
-  for (const n of schemeSamples(networks)) {
-    box.append(el('div', { class: 'pv-row' },
-      el('span', { class: 'pv-name', text: n.name }),
-      el('span', { class: 'badge scheme', text: n.signature.scheme }),
-      el('span', { class: 'pv-sub', text: `Sent in: ${n.signature.location}` })));
-  }
 }
 
 function capRows(tbody, button, noun) {
@@ -144,8 +112,7 @@ function capRows(tbody, button, noun) {
   button.addEventListener('click', () => {
     const open = button.getAttribute('aria-expanded') !== 'true';
     set(open);
-    button.closest('.pair').classList.toggle('open', open);
-    if (!open) button.closest('.card').scrollIntoView({ block: 'nearest' });
+    if (!open) button.parentElement.scrollIntoView({ block: 'nearest' });
   });
   set(false);
 }
@@ -164,9 +131,9 @@ function renderGlance() {
     [sourcePages(data).size, null, 'vendor pages cited, one source link per fact'],
   ];
   for (const [n, total, label] of figs) {
-    $('#g-figs').append(el('li', { class: 'card fig' },
-      el('p', { class: 'fig-n' }, el('strong', { text: n }), ' ', total === null ? '' : el('span', { text: `of ${total}` })),
-      el('p', { class: 'fig-l', text: label })));
+    $('#g-figs').append(el('div', {},
+      el('dt', { text: label }),
+      el('dd', {}, String(n), total === null ? '' : el('small', { text: ` of ${total}` }))));
   }
 
   const signBody = $('#g-sign tbody');
@@ -178,8 +145,8 @@ function renderGlance() {
         ? [el('a', { href: s.source, text: s.scheme }), el('span', { class: 'sub', text: `Sent in: ${s.location}` })]
         : [el('a', { href: n.source, text: 'None documented' })])),
       el('td', {}, n.reversal
-        ? el('a', { href: n.reversal.source, class: 'badge t-good' }, icon('i-check', 'ic sm'), 'Documented')
-        : el('span', { class: 'badge t-none', text: 'Not documented' })),
+        ? el('a', { href: n.reversal.source, class: 'tag good' }, icon('i-check', 'ic sm'), 'Documented')
+        : el('span', { class: 'tag muted', text: 'Not documented' })),
     ));
   }
   capRows(signBody, $('#g-sign-more'), TYPES.network.many);
@@ -260,7 +227,7 @@ function macroTable(item, withDirection) {
     );
     tbody.append(tr);
   }
-  return el('div', { class: 'table-wrap' }, el('table', { class: 'macros' }, thead, tbody));
+  return el('div', { class: 'scroll' }, el('table', { class: 'macros' }, thead, tbody));
 }
 
 function renderNetwork(n, body) {
@@ -320,7 +287,7 @@ function renderList() {
     const rows = el('div', { class: 'rows' });
     for (const e of members) {
       const x = e.item;
-      e.hits = el('span', { class: 'chip hits', hidden: true });
+      e.hits = el('span', { class: 'hits', hidden: true });
       const summary = el('summary', {},
         icon('i-chev', 'ic chev'),
         el('span', { class: 'name', text: x.name }),
@@ -331,16 +298,15 @@ function renderList() {
       if (type === 'network') renderNetwork(x, body);
       else renderTracking(x, body);
       body.append(el('p', { class: 'entry-cta' },
-        el('button', { type: 'button', class: 'btn sm', 'data-build': x.id, text: `Build a postback URL for ${x.name}` })));
+        el('button', { type: 'button', class: 'btn', 'data-build': x.id, text: `Build a postback URL for ${x.name}` })));
       e.rows = [...body.querySelectorAll('tr[data-text]')];
       e.node = el('details', { class: 'entry', id: x.id }, summary, body);
       rows.append(e.node);
     }
-    const badge = el('span', { class: 'chip' });
-    const more = el('button', { type: 'button', class: 'more', 'aria-expanded': 'false', hidden: true });
-    const node = el('section', { class: 'card group', 'aria-labelledby': `grp-${type}` },
-      el('div', { class: 'card-head' },
-        el('span', { class: 'tile' }, icon(TYPES[type].icon)),
+    const badge = el('span', { class: 'group-n' });
+    const more = el('button', { type: 'button', class: 'btn more', 'aria-expanded': 'false', hidden: true });
+    const node = el('section', { class: 'group', 'aria-labelledby': `grp-${type}` },
+      el('div', { class: 'group-head' },
         el('h3', { id: `grp-${type}`, text: TYPES[type].title }),
         badge),
       rows, more);
@@ -358,7 +324,7 @@ function renderList() {
     if (!btn) return;
     $('#b-platform').value = btn.dataset.build;
     onPlatform();
-    $('#builder-h').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    $('#builder-h').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
     $('#b-platform').focus({ preventScroll: true });
   });
 }
@@ -492,7 +458,7 @@ function rebuildRows() {
     check.checked = r.on;
     const name = el('input', { type: 'text', class: 'pname', value: r.name, 'data-i': String(i), 'aria-label': `Parameter name for ${conceptLabel(r.concept)}`, spellcheck: 'false', autocomplete: 'off' });
     const valueCell = el('td', {}, el('code', { class: 'u-val', text: r.value }));
-    if (r.missing) valueCell.append(' ', el('span', { class: 'badge t-warn', text: 'no macro' }));
+    if (r.missing) valueCell.append(' ', el('span', { class: 'tag warn', text: 'no macro' }));
     tbody.append(el('tr', { class: r.on ? null : 'opt', hidden: !r.on && !$('#b-optional').checked },
       el('td', {}, check),
       el('td', {}, name),
@@ -516,7 +482,7 @@ function senderClickText(sender) {
 }
 
 function renderNotes(e) {
-  const dl = el('dl', { class: 'tiles' });
+  const dl = el('dl', { class: 'facts' });
   const x = e.item;
   if (e.type === 'network') {
     if (x.signature) {
@@ -579,7 +545,6 @@ async function init() {
   concepts = new Map(data.concepts.map((c) => [c.id, c]));
   entries = makeEntries();
   renderStats();
-  renderHero();
   renderGlance();
   renderList();
   fillPlatformSelect();
@@ -612,7 +577,5 @@ async function init() {
 
 init().catch(() => {
   $('#load-error').hidden = false;
-  $('#sheet').hidden = true;
-  $('#stats').replaceChildren(el('li', { class: 'chip', text: 'Could not load the data' }));
-  $('#hero-preview').replaceChildren(el('p', { class: 'muted', text: 'The data file did not load.' }));
+  for (const node of document.querySelectorAll('[data-sheet]')) node.hidden = true;
 });
