@@ -10,9 +10,9 @@
       ]
     },
     "https://bitcotasks.com/documentations": {
-      "sha256": "570988d43fa39e38dbd8ab829b27faf72477e42151d565a4133eae0fbe9d8708",
-      "chars": 112784,
-      "changed": "2026-11-13",
+      "sha256": "40d912679bc4e3ea72c88c022adb6f93dc4a8d1dc8b784add10e0ee79bece312",
+      "chars": 126525,
+      "changed": "2026-12-02",
       "vendors": [
         "bitcotasks"
       ]
@@ -34,9 +34,9 @@
       ]
     },
     "https://developer.bitlabs.ai/docs/callback-parameters": {
-      "sha256": "0bdead497d8a3dd32da8e82da0708e86c4101d75e6f453f8cc7a75281b133c40",
-      "chars": 6132,
-      "changed": "2026-11-13",
+      "sha256": "cf558d75ab0f0adc6bb5c505f0dcaea5596cbcc3b0699cee6f36a94c2a1be826",
+      "chars": 5610,
+      "changed": "2026-12-02",
       "vendors": [
         "bitlabs"
       ]
@@ -114,25 +114,25 @@
       ]
     },
     "https://docs.adbreakmedia.com/monetization/postback": {
-      "sha256": "cf414260745fd3db94540855a84668526e2fbe7bd97f5e22d1827e543a49135f",
-      "chars": 4206,
-      "changed": "2026-11-13",
+      "sha256": "e14c6f57470fcd3962d9ba783ed380d45c235d68f30eb74f3e2d70388f1ac386",
+      "chars": 4111,
+      "changed": "2026-12-02",
       "vendors": [
         "adbreak-media"
       ]
     },
     "https://docs.adgem.com/docs/integrate/reward-mechanism/postbacks-v2": {
-      "sha256": "013c5039571dfff68a1eed89c733b0290e06e36cb23798166439ba275954cbad",
-      "chars": 13793,
-      "changed": "2026-11-13",
+      "sha256": "57ea1e101f064ba7adee93f30231e0165dab396bfe675a625416cb570bf67bfd",
+      "chars": 14994,
+      "changed": "2026-12-02",
       "vendors": [
         "adgem"
       ]
     },
     "https://docs.adgem.com/docs/integrate/reward-mechanism/postbacks-v3": {
-      "sha256": "57ee747ea26dbb1a1c0f1cda38c0f77664ea4bd42353ec41d3e8495ece45b944",
-      "chars": 14341,
-      "changed": "2026-11-13",
+      "sha256": "ace09a7749b594fa1b64a12b4a64c53c3dbe50eef0fe63c81dd00f3aa40cf211",
+      "chars": 17150,
+      "changed": "2026-12-02",
       "vendors": [
         "adgem"
       ]
@@ -146,17 +146,17 @@
       ]
     },
     "https://docs.ayetstudios.com/v/product-docs/callbacks-and-testing/callback-verification/hmac-security-hash-optional": {
-      "sha256": "c719fa69bb7f11089452e0a2521940531eee44185984562420bee17625a7f529",
-      "chars": 2350,
-      "changed": "2026-11-13",
+      "sha256": "66f082972a3820931f05402d3553b8bc7925d50942f19a7c24b131c1f935c77b",
+      "chars": 2255,
+      "changed": "2026-12-02",
       "vendors": [
         "ayet-studios"
       ]
     },
     "https://docs.ayetstudios.com/v/product-docs/callbacks-and-testing/callbacks/offerwall-callbacks": {
-      "sha256": "7537e41c2e49c5e8ea4aa47ef4592924e9199de2f9915dbc794a2661da1aff45",
-      "chars": 6238,
-      "changed": "2026-11-13",
+      "sha256": "de8aea4bd587c3ce079ed1e02a6ca432dba4aeff52edc79b752c44e7fadef77e",
+      "chars": 6143,
+      "changed": "2026-12-02",
       "vendors": [
         "ayet-studios"
       ]
@@ -218,9 +218,9 @@
       ]
     },
     "https://docs.digitalturbine.com/dt-offer-wall/task-specific-guides/rewarding-your-users/server-side-rewarding": {
-      "sha256": "30c5937f77be4e55e7d965259427e01e792a0637b79da74afa90f002dc3a8b7d",
-      "chars": 8551,
-      "changed": "2026-11-13",
+      "sha256": "f60f059085436dc906b0b1374e378c5d49f9c89a669b786d753a41707cf3b32b",
+      "chars": 8456,
+      "changed": "2026-12-02",
       "vendors": [
         "digital-turbine"
       ]
@@ -282,41 +282,41 @@
       ]
     },
     "https://docs.moonetix.com/postbacks": {
-      "sha256": "266bb5734b3f3daee3a324b52f4c3b86b949097728b474f493153948ecfa1638",
-      "chars": 7841,
-      "changed": "2026-11-13",
+      "sha256": "ea6a5d742469ae196c5bc5e9103a7625b5478a54df8c7efcb2a5e519661b25f5",
+      "chars": 8220,
+      "changed": "2026-12-02",
       "vendors": [
         "moonetix"
       ]
     },
     "https://docs.mychips.io/reward-handling/deduction-s2s-webhook-postback": {
-      "sha256": "62816c2d09b68e48ff66cd68c56335f747b00ef22d48bbdd8a5e432c4aeb94bd",
-      "chars": 2173,
-      "changed": "2026-11-13",
+      "sha256": "baa745c580dab53412e74be800db64f3e2f6cdef511ce32d6f1a4b1a57ceec36",
+      "chars": 2078,
+      "changed": "2026-12-02",
       "vendors": [
         "mychips"
       ]
     },
     "https://docs.mychips.io/reward-handling/rejected-s2s-webhook-postback": {
-      "sha256": "5d2d06316e590aa29b76e3483e70f75c0958737a99a8c5905f056d0289341f5d",
-      "chars": 2359,
-      "changed": "2026-11-13",
+      "sha256": "86f847c08263222164def5920fed162fcfeda37b8e5374bdfef60458f2a6f9a5",
+      "chars": 2264,
+      "changed": "2026-12-02",
       "vendors": [
         "mychips"
       ]
     },
     "https://docs.mychips.io/reward-handling/validating-the-webhook-s2s": {
-      "sha256": "8f033c0aa04b7298a0313766a752bf61f7ad2fbbbf790c9967f0700f770b695b",
-      "chars": 7107,
-      "changed": "2026-11-13",
+      "sha256": "a4e7b03524c4af3a88280c39342e93cce6ddfe71517b02b7b8d8c7dcf33d60e1",
+      "chars": 7012,
+      "changed": "2026-12-02",
       "vendors": [
         "mychips"
       ]
     },
     "https://docs.mychips.io/reward-handling/webhook-s2s-postback": {
-      "sha256": "d253a643f5e100a718004ecbfac9dcf1ede94662503381d09dbcb3e3c015df42",
-      "chars": 1939,
-      "changed": "2026-11-13",
+      "sha256": "9eecd7a6e48a0fddcc4ed76e2fbdafe1617ad6eb4de323ec27cbb5a8bc45fc5f",
+      "chars": 1844,
+      "changed": "2026-12-02",
       "vendors": [
         "mychips"
       ]
@@ -330,33 +330,33 @@
       ]
     },
     "https://docs.primeearn.com/integration/postbacks": {
-      "sha256": "7be104c09236c5da024d9e841c19d207611cc908a406327fb9d369fbc066cb34",
-      "chars": 13000,
-      "changed": "2026-11-13",
+      "sha256": "dfaea86a5da467f4cbc3502836a1edc7c0c7eb47c4a3be924091f4317a2b244d",
+      "chars": 13193,
+      "changed": "2026-12-02",
       "vendors": [
         "prime-earn"
       ]
     },
     "https://docs.primeearn.com/surveys/faq": {
-      "sha256": "6f58469c7b5a102759918ce375136c67e88911bc9a7ea4d4449c8da2e23060db",
-      "chars": 11743,
-      "changed": "2026-11-13",
+      "sha256": "f1cbcac82f1fb92e35fc364c66f06138a743730fb7fbf9109c9363d862ca5920",
+      "chars": 11713,
+      "changed": "2026-12-02",
       "vendors": [
         "prime-earn"
       ]
     },
     "https://docs.primeearn.com/surveys/iframe": {
-      "sha256": "f663854c47763609868416dd1fce262576e26930ac70f05e4263f7c3e3415790",
-      "chars": 5441,
-      "changed": "2026-11-13",
+      "sha256": "e88808ae5dd74189af470847287d9b5c79d37f599543d15b7a437d109f226a97",
+      "chars": 5413,
+      "changed": "2026-12-02",
       "vendors": [
         "prime-earn"
       ]
     },
     "https://docs.prodegeads.com/postbacks/postback-information": {
-      "sha256": "ba72fdc261966f76538e4c39c450b676bb063d7b9b4043cf3e3a566b8f466f4d",
-      "chars": 6257,
-      "changed": "2026-11-13",
+      "sha256": "19e046d87d612f88a96265c3baa8cda2a3de75f13eb6bb81faef88589c680ea9",
+      "chars": 6162,
+      "changed": "2026-12-02",
       "vendors": [
         "adgate-media"
       ]
@@ -434,9 +434,9 @@
       ]
     },
     "https://help-center.affise.com/en/articles/6476587-server-postback-errors": {
-      "sha256": "374d9076b8a8992b0498ca8bb18f66fc1af07aa200cab3113bf6dfc8fb7431bf",
-      "chars": 8411,
-      "changed": "2026-11-13",
+      "sha256": "579472b4eaaa20d7bba52d0f67cde02c1aa6565f986359647dd1a9314d11e080",
+      "chars": 8441,
+      "changed": "2026-12-02",
       "vendors": [
         "affise"
       ]
@@ -482,9 +482,9 @@
       ]
     },
     "https://help.besitoscorp.com/en/articles/11794071-postback-data": {
-      "sha256": "a72cd31ed2b507abf0979875471ac5e43266287deb14ed9e0394f016689665ef",
-      "chars": 4921,
-      "changed": "2026-11-13",
+      "sha256": "6113c7acd54bf0bcde8f5a0c001a025fa54a4ef9edbd6b1df2487db35f02aec2",
+      "chars": 4916,
+      "changed": "2026-12-02",
       "vendors": [
         "besitos"
       ]
@@ -498,9 +498,9 @@
       ]
     },
     "https://help.redtrack.io/?p=423": {
-      "sha256": "27e8b5bce659d27cf4a53e38fccebc9523531218fbc87add57c06f107db7ddd2",
-      "chars": 13097,
-      "changed": "2026-11-13",
+      "sha256": "d1508b853218264e1cfcbb44cc90642441dbfda6341a878e9a4e2256ae84a6fb",
+      "chars": 13137,
+      "changed": "2026-12-02",
       "vendors": [
         "redtrack"
       ]
@@ -530,17 +530,17 @@
       ]
     },
     "https://help.redtrack.io/knowledgebase/tracking-event-types/": {
-      "sha256": "5979824744ddfab02bb99d1ac16800243105e2a29a99f4c50f3878682e01a8fa",
-      "chars": 16314,
-      "changed": "2026-11-13",
+      "sha256": "51194375a47150e0530128e79048eec5cdd7dd8506a9746aef30e386acdf4a3a",
+      "chars": 16228,
+      "changed": "2026-12-02",
       "vendors": [
         "redtrack"
       ]
     },
     "https://helpdesk.everflow.io/collaborator/managing-postbacks-as-a-partner": {
-      "sha256": "b9982e30816f49b9357394c1bd70635a1d1e7281452179db166b274e2366d0d4",
-      "chars": 9272,
-      "changed": "2026-11-13",
+      "sha256": "fa2a2287036f238dd97237cd8261f12278ae2d1f4b68688a0a743d25d76c1f86",
+      "chars": 9614,
+      "changed": "2026-12-02",
       "vendors": [
         "everflow"
       ]
@@ -570,17 +570,17 @@
       ]
     },
     "https://make-money.gitbook.io/integration/overview/postback-hashing": {
-      "sha256": "e6261e898b256ccafbe986a696125c53b3b2b2bbbf75c73653cd1ac7a09bdf70",
-      "chars": 1286,
-      "changed": "2026-11-13",
+      "sha256": "9faabaec55e6af4d025a06027b05e6ef479b99ef49c5f911b639c276481d5b74",
+      "chars": 1191,
+      "changed": "2026-12-02",
       "vendors": [
         "mm-wall"
       ]
     },
     "https://make-money.gitbook.io/integration/overview/postbacks": {
-      "sha256": "cc8913891acf45c810266d93da6af356b381770f43c43d79c9e8db9d59fd8798",
-      "chars": 1259,
-      "changed": "2026-11-13",
+      "sha256": "32645e55df32a1147de0c90f22ecf513e3e4a57934abfd1d097e9db0c4ab40a3",
+      "chars": 1164,
+      "changed": "2026-12-02",
       "vendors": [
         "mm-wall"
       ]
@@ -594,9 +594,9 @@
       ]
     },
     "https://pubscale.gitbook.io/offerwall-sdk/server-to-server-s2s-callback-configuration": {
-      "sha256": "a712072d1440b7912cf82330204337fab4498c687fa4dd130cc3b028cc7f4b43",
-      "chars": 5121,
-      "changed": "2026-11-13",
+      "sha256": "b74b2fae6b99425cdfaca086d04a86f15ca7c9448cbefc95d11eca3a93debca3",
+      "chars": 5026,
+      "changed": "2026-12-02",
       "vendors": [
         "pubscale"
       ]
@@ -610,9 +610,9 @@
       ]
     },
     "https://supply-docs.tapresearch.com/docs/3.x/hosted-link/handling-rewards": {
-      "sha256": "e04cc0a4cfe9ec8ad5a708897a0418e6d92e3c9a1724a7cb9f76ab88f99d2b46",
-      "chars": 10257,
-      "changed": "2026-11-13",
+      "sha256": "b57d54210c8c220862f44ff7936634e206fd8c46e9a1a4e3f87dd9f58faa1dfc",
+      "chars": 16822,
+      "changed": "2026-12-02",
       "vendors": [
         "tapresearch"
       ]
@@ -658,9 +658,9 @@
       ]
     },
     "https://theoremreach.com/docs/offers_api": {
-      "sha256": "0f7dc63d4803c42264cf23798fa1d67412fe923ee553e21631586d3aa3ae2023",
-      "chars": 7725,
-      "changed": "2026-11-13",
+      "sha256": "ffb40bc5f8e969d17fab0bd6d2fe4c00b14434b9adbcbafe48334593a755539d",
+      "chars": 8423,
+      "changed": "2026-12-02",
       "vendors": [
         "theoremreach"
       ]
@@ -682,9 +682,9 @@
       ]
     },
     "https://theoremreach.com/docs/user_demographics": {
-      "sha256": "52e9e22b43088976c7cf6c2a1ffca073398592a1675be18f49d900403348edac",
+      "sha256": "618cc434acf53ea917e3eccf41d555727ac37717d104d474ea889bbf4a0ce9a5",
       "chars": 8644,
-      "changed": "2026-11-13",
+      "changed": "2026-12-02",
       "vendors": [
         "theoremreach"
       ]
@@ -706,9 +706,9 @@
       ]
     },
     "https://www.cpalead.com/en/postback/documentation": {
-      "sha256": "2a28a3fbef25510e337a0b902bbb4f37892bcc708f7cfcd3406ed54409ddca55",
-      "chars": 25939,
-      "changed": "2026-11-13",
+      "sha256": "41afdcea426a7f9d564dd1e79d7423358268a081d1609f816d970e73a4d1d7aa",
+      "chars": 26303,
+      "changed": "2026-12-02",
       "vendors": [
         "cpalead"
       ]
