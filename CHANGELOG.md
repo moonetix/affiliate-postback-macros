@@ -2,6 +2,13 @@
 
 All notable changes to the data and tooling. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Changed
+
+- Re-verified the 29 vendor pages the source watch flagged on 2026-12-02 (19 vendors). Every cited macro, signature scheme and allowlisted IP is still on its page; those vendors are now marked checked December 2026.
+- Moonetix: `{app_id}` is no longer in the documented macro list, so it is replaced by `{offer_image}`, the offer image URL the docs now list.
+
 ## [1.2.0] - 2026-11-13
 
 ### Added

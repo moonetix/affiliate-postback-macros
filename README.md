@@ -82,13 +82,13 @@ The URL an advertiser or network calls to report a conversion to the platform.
 
 | Platform | Method | Example from the vendor docs | Source |
 | --- | --- | --- | --- |
-| [Affise](#affise) | GET or POST | `https://abbbc.affise.com/postback?clickid={clickid}&pid={pub_id}` | [docs](https://help-center.affise.com/en/articles/6474604-set-up-s2s-integration-with-advertisers), checked November 2026 |
+| [Affise](#affise) | GET or POST | `https://abbbc.affise.com/postback?clickid={clickid}&pid={pub_id}` | [docs](https://help-center.affise.com/en/articles/6474604-set-up-s2s-integration-with-advertisers), checked December 2026 |
 | [BeMob](#bemob) | GET | `https://xxxxx.bemobtrk.com/postback?cid=REPLACE&payout=OPTIONAL&txid=REPLACE&status=REPLACE` | [docs](https://docs.bemob.com/en/postback-settings-of-affiliate-network), checked November 2026 |
 | [Binom](#binom) | GET | `https://binom.org/click?cnv_id={sub1}&payout={sum}&cnv_status={status}` | [docs](https://docs.binom.org/postback-v2.php), checked November 2026 |
 | [CAKE](#cake) | GET | `https://demo-new.cakemarketing.com/p.ashx?o=976&e=ld&f=pb&r=REQUEST_SESSION_ID&t=TRANSACTION_ID` | [docs](https://support.getcake.com/support/solutions/articles/5000546408-how-to-implement-server-to-server-tracking-using-a-postback-url), checked November 2026 |
-| [Everflow](#everflow) | GET | `https://trk.example.com/?nid=123&transaction_id={transaction_id}&amount=99.99&currency=USD` | [docs](https://helpdesk.everflow.io/customer/accessing-editing-s2s-postback-urls), checked November 2026 |
+| [Everflow](#everflow) | GET | `https://trk.example.com/?nid=123&transaction_id={transaction_id}&amount=99.99&currency=USD` | [docs](https://helpdesk.everflow.io/customer/accessing-editing-s2s-postback-urls), checked December 2026 |
 | [Keitaro](#keitaro) | GET | `http://IP/postback-key/postback?subid=REPLACE&status=REPLACE&payout=REPLACE` | [docs](https://docs.keitaro.io/en/conversions-and-postback/postback.html), checked November 2026 |
-| [RedTrack](#redtrack) | GET | `https://your.dedicated.tracking.domain.com/postback?clickid={affiliate_network_parameter}` | [docs](https://help.redtrack.io/?p=423), checked November 2026 |
+| [RedTrack](#redtrack) | GET | `https://your.dedicated.tracking.domain.com/postback?clickid={affiliate_network_parameter}` | [docs](https://help.redtrack.io/?p=423), checked December 2026 |
 | [Voluum](#voluum) | GET | `https://voluum_dedicated_domain.com/postback?cid=REPLACE&payout=OPTIONAL&txid=OPTIONAL` | [docs](https://doc.voluum.com/en/submitting_postback_url.html), checked November 2026 |
 
 ### How inbound postbacks are secured
@@ -108,7 +108,7 @@ None of these platforms documents an HMAC signature on inbound postbacks. Protec
 
 ### Affise
 
-Network platform. [affise.com](https://affise.com). Sources checked November 2026.
+Network platform. [affise.com](https://affise.com). Sources checked December 2026.
 
 Inbound postback (GET or POST):
 
@@ -245,7 +245,7 @@ Replace REQUEST_SESSION_ID with the advertiser's token for the parameter that re
 
 ### Everflow
 
-Network platform. [everflow.io](https://www.everflow.io). Sources checked November 2026.
+Network platform. [everflow.io](https://www.everflow.io). Sources checked December 2026.
 
 Inbound postback (GET):
 
@@ -323,7 +323,7 @@ The postback key in the path authenticates the request. subid and status are man
 
 ### RedTrack
 
-Tracker. [redtrack.io](https://www.redtrack.io). Sources checked November 2026.
+Tracker. [redtrack.io](https://www.redtrack.io). Sources checked December 2026.
 
 Inbound postback (GET):
 
@@ -397,32 +397,32 @@ What an offerwall network sends to your server when a user earns or loses a rewa
 
 | Network | Scheme | Signed input | Sent in | Key | Source |
 | --- | --- | --- | --- | --- | --- |
-| [Moonetix](#moonetix) | HMAC-SHA256 | transaction_id:user_id:reward:status | {hash} macro, lowercase hex | Postback secret key | [docs](https://docs.moonetix.com/postbacks#verify), checked November 2026 |
-| [AdBreak Media](#adbreak-media) | SHA-256 (keyed by concatenation) | [YOUR_USER_ID] + [OFFER_ID] + [TXID] + publisher secret key | [HASH] macro | Publisher secret key from the dashboard settings (secret credentials) | [docs](https://docs.adbreakmedia.com/monetization/postback), checked November 2026 |
-| [AdGate Media](#adgate-media) | None documented |  |  |  | [docs](https://docs.prodegeads.com/postbacks/postback-information), checked November 2026 |
-| [AdGem](#adgem) | HMAC-SHA256 | v2: the full postback URL with the verifier parameter removed. v3: the request body. | verifier query parameter (v2); Signature header (v3) | Postback secret key | [docs](https://docs.adgem.com/docs/integrate/reward-mechanism/postbacks-v3), checked November 2026 |
+| [Moonetix](#moonetix) | HMAC-SHA256 | transaction_id:user_id:reward:status | {hash} macro, lowercase hex | Postback secret key | [docs](https://docs.moonetix.com/postbacks#verify), checked December 2026 |
+| [AdBreak Media](#adbreak-media) | SHA-256 (keyed by concatenation) | [YOUR_USER_ID] + [OFFER_ID] + [TXID] + publisher secret key | [HASH] macro | Publisher secret key from the dashboard settings (secret credentials) | [docs](https://docs.adbreakmedia.com/monetization/postback), checked December 2026 |
+| [AdGate Media](#adgate-media) | None documented |  |  |  | [docs](https://docs.prodegeads.com/postbacks/postback-information), checked December 2026 |
+| [AdGem](#adgem) | HMAC-SHA256 | v2: the full postback URL with the verifier parameter removed. v3: the request body. | verifier query parameter (v2); Signature header (v3) | Postback secret key | [docs](https://docs.adgem.com/docs/integrate/reward-mechanism/postbacks-v3), checked December 2026 |
 | [adjoe](#adjoe) | SHA-1 (keyed by concatenation) | trans_uuid + user_uuid + currency + coin_amount + device_id + sdk_app_id + s2s_token | sid query parameter, hex | S2S token from the Monetize Dashboard payout setup | [docs](https://docs.adjoe.io/rewarded-solutions/setting-up-rewarding/server-to-server-payouts/), checked November 2026 |
 | [AppsPrize (AppSamurai)](#appsprize-appsamurai) | SHA-256 (keyed by concatenation) | concatenate(trans_id, user_id, coin_amount, coin_currency, app_token, s2s_token) | sig parameter | s2s_token, generated by AppsPrize once you share your endpoint URL | [docs](https://appsamurai.com/help/appsprize-using-the-sdk/), checked November 2026 |
-| [ayeT-Studios](#ayet-studios) | HMAC-SHA256 | All request parameters sorted by key, values URL-encoded (space as +), joined as a query string | X-Ayetstudios-Security-Hash header, hex | Publisher API key | [docs](https://docs.ayetstudios.com/v/product-docs/callbacks-and-testing/callback-verification/hmac-security-hash-optional), checked November 2026 |
-| [Besitos](#besitos) | HMAC-SHA256 | The webhook URL as received, with the verifier parameter removed | verifier query parameter at the end of the URL | Webhook secret key from the Besitos Admin Portal | [docs](https://help.besitoscorp.com/en/articles/11106589-postback-setup), checked November 2026 |
-| [BitcoTasks](#bitcotasks) | MD5 (keyed by concatenation) | subId + transId + reward + secret key | signature parameter | Secret Key of the app (My Apps) | [docs](https://bitcotasks.com/documentations#ow_security), checked November 2026 |
-| [BitLabs](#bitlabs) | HMAC-SHA1 | The whole callback URL without the trailing &hash= value | hash query parameter, hex | App secret key | [docs](https://developer.bitlabs.ai/docs/securing-callbacks-through-hashing), checked November 2026 |
+| [ayeT-Studios](#ayet-studios) | HMAC-SHA256 | All request parameters sorted by key, values URL-encoded (space as +), joined as a query string | X-Ayetstudios-Security-Hash header, hex | Publisher API key | [docs](https://docs.ayetstudios.com/v/product-docs/callbacks-and-testing/callback-verification/hmac-security-hash-optional), checked December 2026 |
+| [Besitos](#besitos) | HMAC-SHA256 | The webhook URL as received, with the verifier parameter removed | verifier query parameter at the end of the URL | Webhook secret key from the Besitos Admin Portal | [docs](https://help.besitoscorp.com/en/articles/11106589-postback-setup), checked December 2026 |
+| [BitcoTasks](#bitcotasks) | MD5 (keyed by concatenation) | subId + transId + reward + secret key | signature parameter | Secret Key of the app (My Apps) | [docs](https://bitcotasks.com/documentations#ow_security), checked December 2026 |
+| [BitLabs](#bitlabs) | HMAC-SHA1 | The whole callback URL without the trailing &hash= value | hash query parameter, hex | App secret key | [docs](https://developer.bitlabs.ai/docs/securing-callbacks-through-hashing), checked December 2026 |
 | [Cherries](#cherries) | HMAC-SHA256 | The entire return URL minus the hash parameter | hash query parameter, always last, URL-safe Base64 without padding | Secret hash key (the docs do not say where to find it) | [docs](https://cherries.readme.io/docs/hashing), checked November 2026 |
-| [CPAlead](#cpalead) | Shared secret in the URL | Nothing is signed: the saved postback password itself is sent in the URL. | {password} macro | Postback Password from Postback Configuration (optional, at least 6 characters) | [docs](https://www.cpalead.com/en/postback/documentation), checked November 2026 |
-| [Digital Turbine (DT Offer Wall)](#digital-turbine-dt-offer-wall) | SHA-1 (keyed by concatenation) | security_token + uid + amount + _trans_id_ + pub0 ... pub9 (those present) | sid query parameter, hex | Security token from the Reward Handling settings in the DT Console | [docs](https://docs.digitalturbine.com/dt-offer-wall/task-specific-guides/rewarding-your-users/server-side-rewarding), checked November 2026 |
+| [CPAlead](#cpalead) | Shared secret in the URL | Nothing is signed: the saved postback password itself is sent in the URL. | {password} macro | Postback Password from Postback Configuration (optional, at least 6 characters) | [docs](https://www.cpalead.com/en/postback/documentation), checked December 2026 |
+| [Digital Turbine (DT Offer Wall)](#digital-turbine-dt-offer-wall) | SHA-1 (keyed by concatenation) | security_token + uid + amount + _trans_id_ + pub0 ... pub9 (those present) | sid query parameter, hex | Security token from the Reward Handling settings in the DT Console | [docs](https://docs.digitalturbine.com/dt-offer-wall/task-specific-guides/rewarding-your-users/server-side-rewarding), checked December 2026 |
 | [inBrain.ai](#inbrainai) | MD5 (keyed by concatenation) | PanelistId + RewardId + Callback Secret | Sig property of the JSON body | Callback Secret from the Postback tab of the publisher dashboard | [docs](https://docs.inbrain.ai/docs/survey-link/specifications/s2s-callbacks/index.html), checked November 2026 |
 | [Lootably](#lootably) | SHA-256 (keyed by concatenation) | userID + ip + revenue + currencyReward + postback secret | {hash} macro | Postback secret of the placement | [docs](https://documentation.lootably.com/docs/postbacks), checked November 2026 |
-| [MM Wall](#mm-wall) | HMAC-SHA1 | The entire postback URL before &hash= | hash query parameter, hex | Pre-shared secret key from your account manager | [docs](https://make-money.gitbook.io/integration/overview/postback-hashing), checked November 2026 |
+| [MM Wall](#mm-wall) | HMAC-SHA1 | The entire postback URL before &hash= | hash query parameter, hex | Pre-shared secret key from your account manager | [docs](https://make-money.gitbook.io/integration/overview/postback-hashing), checked December 2026 |
 | [Monlix](#monlix) | Shared secret in the URL | Nothing is signed: the secret itself is sent in the URL. | {{secretKey}} macro | Site secret key | [docs](https://docs.monlix.com/docs/postback), checked November 2026 |
-| [MyChips (LoyaltyPlay)](#mychips-loyaltyplay) | HMAC-SHA256 | The raw query string as received, not URL-decoded, without the signature parameter: pairs sorted by key then value (byte-wise), joined as key=value with & | {signature} macro in a query parameter of your choice, lowercase hex | Signing secret generated on the dashboard Settings page, used as text (not hex-decoded) | [docs](https://docs.mychips.io/reward-handling/validating-the-webhook-s2s), checked November 2026 |
+| [MyChips (LoyaltyPlay)](#mychips-loyaltyplay) | HMAC-SHA256 | The raw query string as received, not URL-decoded, without the signature parameter: pairs sorted by key then value (byte-wise), joined as key=value with & | {signature} macro in a query parameter of your choice, lowercase hex | Signing secret generated on the dashboard Settings page, used as text (not hex-decoded) | [docs](https://docs.mychips.io/reward-handling/validating-the-webhook-s2s), checked December 2026 |
 | [Offery](#offery) | MD5 (keyed by concatenation) | subId + transId + reward + secret key | signature parameter | Secret key from Offery | [docs](https://offery.io/docs/), checked November 2026 |
 | [Playfull](#playfull) | SHA-1 (keyed by concatenation) | All parameters except hash_key, sorted alphabetically by name, joined as key=value with &, then & and your API key appended | {hash_key} macro | API key | [docs](https://docs.playfull.com/offerwall/hosted#postback-hashing), checked November 2026 |
-| [Prime Earn](#prime-earn) | SHA-1 (keyed by concatenation) | The full postback URL without the hash and shash parameters, followed by the salt | hash query parameter | appSecurityHashSalt from the publisher dashboard | [docs](https://docs.primeearn.com/integration/postbacks), checked November 2026 |
-| [PubScale](#pubscale) | MD5 (keyed by concatenation) | secret_key.user_id.value.token, joined with dots, with value converted from decimal to integer | signature query parameter, hex | Secret key provided along with the app API key | [docs](https://pubscale.gitbook.io/offerwall-sdk/server-to-server-s2s-callback-configuration), checked November 2026 |
+| [Prime Earn](#prime-earn) | SHA-1 (keyed by concatenation) | The full postback URL without the hash and shash parameters, followed by the salt | hash query parameter | appSecurityHashSalt from the publisher dashboard | [docs](https://docs.primeearn.com/integration/postbacks), checked December 2026 |
+| [PubScale](#pubscale) | MD5 (keyed by concatenation) | secret_key.user_id.value.token, joined with dots, with value converted from decimal to integer | signature query parameter, hex | Secret key provided along with the app API key | [docs](https://pubscale.gitbook.io/offerwall-sdk/server-to-server-s2s-callback-configuration), checked December 2026 |
 | [RapidoReach](#rapidoreach) | MD5 (keyed by concatenation) | txnHash: transactionId + AppSecret. offerHash: transactionId + AppKey. | txnHash and offerHash query parameters, lowercase hex | App Secret (also called Transaction Key) and App Key | [docs](https://docs.rapidoreach.com/docs/v2/sdk/callbacks), checked November 2026 |
 | [Tapjoy (Unity)](#tapjoy-unity) | MD5 (standard), HMAC-SHA256 (improved) | Standard: id:snuid:currency:secret_key. Improved: the request body. | verifier query parameter; X-Tapjoy-Signature header | Virtual currency secret key | [docs](https://docs.unity.com/en-us/grow/offerwall/monetization/virtual-currency/self-managed-currency), checked November 2026 |
-| [TapResearch](#tapresearch) | HMAC-MD5 | The query string before &sig=, percent-decoded with literal + kept | sig query parameter, always last, lowercase hex | App API Secret from the Publisher Dashboard | [docs](https://supply-docs.tapresearch.com/docs/3.x/hosted-link/handling-rewards), checked November 2026 |
-| [TheoremReach](#theoremreach) | SHA-1 based hash (exact method not on the public pages) | Not documented publicly for the reward callback | hash query parameter | Not stated for the callback. The secret key and hash examples are in the publisher dashboard. | [docs](https://theoremreach.com/docs/offerwall), checked November 2026 |
+| [TapResearch](#tapresearch) | HMAC-MD5 | The query string before &sig=, percent-decoded with literal + kept | sig query parameter, always last, lowercase hex | App API Secret from the Publisher Dashboard | [docs](https://supply-docs.tapresearch.com/docs/3.x/hosted-link/handling-rewards), checked December 2026 |
+| [TheoremReach](#theoremreach) | SHA-1 based hash (exact method not on the public pages) | Not documented publicly for the reward callback | hash query parameter | Not stated for the callback. The secret key and hash examples are in the publisher dashboard. | [docs](https://theoremreach.com/docs/offerwall), checked December 2026 |
 | [Unity LevelPlay (ironSource)](#unity-levelplay-ironsource) | MD5 (keyed by concatenation) | timestamp + eventId + userId + rewards + private key | signature parameter | Private Key from the S2S callback settings (optional) | [docs](https://docs.unity.com/en-us/grow/levelplay/platform/settings/event-handlers), checked November 2026 |
 | [UPWALL](#upwall) | Shared secret in the URL | Nothing is signed: the postback password itself is sent in the URL. | {password} macro | Postback password | [docs](https://upwall.io/docs/postback), checked November 2026 |
 | [Wannads](#wannads) | MD5 (keyed by concatenation) | user_id + transaction_id + reward + secret | {signature} macro | Secret of the app (not the API secret) | [docs](https://wannads.com/documentation/postback/app), checked November 2026 |
@@ -465,7 +465,7 @@ What an offerwall network sends to your server when a user earns or loses a rewa
 
 ### Moonetix
 
-[moonetix.com](https://moonetix.com). Method: GET. Sources checked November 2026.
+[moonetix.com](https://moonetix.com). Method: GET. Sources checked December 2026.
 
 ```text
 https://yoursite.com/postback?user={user_id}&tx={transaction_id}&event={event_id}&status={status}&reward={reward}&payout={payout}&hash={hash}
@@ -487,7 +487,7 @@ https://yoursite.com/postback?user={user_id}&tx={transaction_id}&event={event_id
 | IP address | `{ip}` | IP the user started the offer from. | [docs](https://docs.moonetix.com/postbacks#macros) |
 | Sub ID | `{sub1} ... {sub5}` |  | [docs](https://docs.moonetix.com/postbacks#macros) |
 | Other | `{integration}` | offerwall, api or sdk. | [docs](https://docs.moonetix.com/postbacks#macros) |
-| Other | `{app_id}` | Useful when one URL serves several offerwalls. | [docs](https://docs.moonetix.com/postbacks#macros) |
+| Other | `{offer_image}` | Full URL of the offer image, the same as thumbnail_url in the Offers API. | [docs](https://docs.moonetix.com/postbacks#macros) |
 | Security | `{hash}` |  | [docs](https://docs.moonetix.com/postbacks#verify) |
 
 **Signature.** HMAC-SHA256. Signed input: transaction_id:user_id:reward:status. Hash the values exactly as they arrive. The postback secret key is not the link hash salt. [docs](https://docs.moonetix.com/postbacks#verify)
@@ -498,7 +498,7 @@ https://yoursite.com/postback?user={user_id}&tx={transaction_id}&event={event_id
 
 ### AdBreak Media
 
-[adbreakmedia.com](https://adbreakmedia.com). Method: GET. Sources checked November 2026.
+[adbreakmedia.com](https://adbreakmedia.com). Method: GET. Sources checked December 2026.
 
 ```text
 https://example.com/api/adbreakmedia?user=[YOUR_USER_ID]&reward=[REWARD_VALUE]&offerName=[OFFER_NAME]&offerId=[OFFER_ID]&ip=[USER_IP]&status=[STATUS]&transaction_id=[TXID]&country=[COUNTRY]&is_multi=[MULTI_EVENT]&ename=[EVENT_NAME]&eid=[EVENT_ID]&hash=[HASH]&sub1=[SUB1]&sub2=[SUB2]
@@ -527,7 +527,7 @@ https://example.com/api/adbreakmedia?user=[YOUR_USER_ID]&reward=[REWARD_VALUE]&o
 
 ### AdGate Media
 
-[adgatemedia.com](https://adgatemedia.com). Method: GET. Sources checked November 2026.
+[adgatemedia.com](https://adgatemedia.com). Method: GET. Sources checked December 2026.
 
 | Concept | Macro | Notes | Source |
 | --- | --- | --- | --- |
@@ -547,7 +547,7 @@ https://example.com/api/adbreakmedia?user=[YOUR_USER_ID]&reward=[REWARD_VALUE]&o
 
 ### AdGem
 
-[adgem.com](https://adgem.com). Method: GET (v2), POST JSON (v3). Sources checked November 2026.
+[adgem.com](https://adgem.com). Method: GET (v2), POST JSON (v3). Sources checked December 2026.
 
 | Concept | Macro | Notes | Source |
 | --- | --- | --- | --- |
@@ -615,7 +615,7 @@ https://example.com/example?sid={sid}&trans_uuid={trans_uuid}&user_uuid={user_uu
 
 ### ayeT-Studios
 
-[ayetstudios.com](https://www.ayetstudios.com). Method: GET. Sources checked November 2026.
+[ayetstudios.com](https://www.ayetstudios.com). Method: GET. Sources checked December 2026.
 
 | Concept | Macro | Notes | Source |
 | --- | --- | --- | --- |
@@ -636,7 +636,7 @@ https://example.com/example?sid={sid}&trans_uuid={trans_uuid}&user_uuid={user_uu
 
 ### Besitos
 
-[besitoscorp.com](https://besitoscorp.com). Method: GET. Sources checked November 2026.
+[besitoscorp.com](https://besitoscorp.com). Method: GET. Sources checked December 2026.
 
 | Concept | Macro | Notes | Source |
 | --- | --- | --- | --- |
@@ -662,7 +662,7 @@ https://example.com/example?sid={sid}&trans_uuid={trans_uuid}&user_uuid={user_uu
 
 ### BitcoTasks
 
-[bitcotasks.com](https://bitcotasks.com). Method: POST. Sources checked November 2026.
+[bitcotasks.com](https://bitcotasks.com). Method: POST. Sources checked December 2026.
 
 | Concept | Macro | Notes | Source |
 | --- | --- | --- | --- |
@@ -688,7 +688,7 @@ https://example.com/example?sid={sid}&trans_uuid={trans_uuid}&user_uuid={user_uu
 
 ### BitLabs
 
-[bitlabs.ai](https://bitlabs.ai). Method: GET. Sources checked November 2026.
+[bitlabs.ai](https://bitlabs.ai). Method: GET. Sources checked December 2026.
 
 | Concept | Macro | Notes | Source |
 | --- | --- | --- | --- |
@@ -736,7 +736,7 @@ https://domain.com/postbacks/cherries?userid={pid}&status={status}&subcode={subc
 
 ### CPAlead
 
-[cpalead.com](https://www.cpalead.com). Method: GET. Sources checked November 2026.
+[cpalead.com](https://www.cpalead.com). Method: GET. Sources checked December 2026.
 
 ```text
 https://example.com/postback/cpalead.php?subid={subid}&lead_id={lead_id}&campaign_id={campaign_id}&campaign_name={campaign_name}&payout={payout}&password={password}
@@ -766,7 +766,7 @@ https://example.com/postback/cpalead.php?subid={subid}&lead_id={lead_id}&campaig
 
 ### Digital Turbine (DT Offer Wall)
 
-[digitalturbine.com](https://www.digitalturbine.com). Method: GET. Sources checked November 2026.
+[digitalturbine.com](https://www.digitalturbine.com). Method: GET. Sources checked December 2026.
 
 ```text
 https://game.com/ofw?uid=12345&amount=10.50&currency_name=Coins&currency_id=coins&_trans_id_=f4a7c2d9-1e6b-4f58-9a23-8d7e45bfc012&sid=f3c1a97be8d52a61b40798fc3e15d6a42f89c550&pub0=value0&pub1=value1&pub2=value2&offer_title=Default+Offer&payout_net=5.00&net_payout_eur=4.50&payout_gross=6.00&payout_currency=EUR&step_index=2&lpid=123456&vcs_enabled=false&placement_id=default
@@ -842,7 +842,7 @@ POST http://yourdomainname.com/path/to/your/successendpoint {"Sig":"cd917216cb4c
 
 ### MM Wall
 
-[mm-wall.com](https://mm-wall.com). Method: Not stated (macros in the URL query string). Sources checked November 2026.
+[mm-wall.com](https://mm-wall.com). Method: Not stated (macros in the URL query string). Sources checked December 2026.
 
 ```text
 https://example.com/success?user_id={user_id}&amount={amount}&payout={payout}&transaction_id={transaction_id}&user_ip={user_ip}&subid={subid}&offerid={offerid}&offername={offername}
@@ -890,7 +890,7 @@ https://example.com/success?user_id={user_id}&amount={amount}&payout={payout}&tr
 
 ### MyChips (LoyaltyPlay)
 
-[mychips.io](https://mychips.io). Method: GET. Sources checked November 2026.
+[mychips.io](https://mychips.io). Method: GET. Sources checked December 2026.
 
 ```text
 https://yourdomain.com/?user_id={user_id}&payout={payout}...
@@ -972,7 +972,7 @@ https://www.my_url.com?user_id={uid}&payout={payout}&mission_id={mission_id}&tra
 
 ### Prime Earn
 
-[primeearn.com](https://www.primeearn.com). Method: GET. Sources checked November 2026.
+[primeearn.com](https://www.primeearn.com). Method: GET. Sources checked December 2026.
 
 ```text
 https://your-server.com/reward?user={user}&amount={reward}&type={type}&tx={tx_id}
@@ -1002,7 +1002,7 @@ https://your-server.com/reward?user={user}&amount={reward}&type={type}&tx={tx_id
 
 ### PubScale
 
-[pubscale.com](https://pubscale.com). Method: GET. Sources checked November 2026.
+[pubscale.com](https://pubscale.com). Method: GET. Sources checked December 2026.
 
 ```text
 http://www.example.com/payments/offers/pubscale?user_id={user_id}&value={value}&token={token}&signature={signature}
@@ -1078,7 +1078,7 @@ http://www.example.com/payments/offers/pubscale?user_id={user_id}&value={value}&
 
 ### TapResearch
 
-[tapresearch.com](https://www.tapresearch.com). Method: GET. Sources checked November 2026.
+[tapresearch.com](https://www.tapresearch.com). Method: GET. Sources checked December 2026.
 
 ```text
 https://your-postback-url.example.com/postback?api_token=your-api-token&cpid=tap_37939e4ede350f3a8d5149d2fcaa025e&ip_address=203.0.113.42&offer_identifier=8f14e45fceea167a5a36dedd4bea2543&payout_amount=191&payout_currency=gold&payout_type=3&revenue=0.5&tid=777ca23551a4a9173920c22e1ed7f4f3&uid=developers%40tapresearch.com&sig=435ad87fb971836540ebc3a320efe9f1
@@ -1109,7 +1109,7 @@ https://your-postback-url.example.com/postback?api_token=your-api-token&cpid=tap
 
 ### TheoremReach
 
-[theoremreach.com](https://theoremreach.com). Method: Callback URL with replacement variables (HTTP method not documented). Sources checked November 2026.
+[theoremreach.com](https://theoremreach.com). Method: Callback URL with replacement variables (HTTP method not documented). Sources checked December 2026.
 
 ```text
 https://newpartner.com?transaction_id=123&currency=0.50&reward=100&partner_id=123&hash=sha1-hash
